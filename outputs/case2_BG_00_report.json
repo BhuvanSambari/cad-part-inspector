@@ -1,0 +1,325 @@
+{
+  "image": "BG_00.png",
+  "global_offset_px": [
+    -4.1,
+    4.4
+  ],
+  "global_scale": 1.0,
+  "parts": [
+    {
+      "stencil": 1,
+      "name": "Side cover 2",
+      "type": "Side cover",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 2,
+      "name": "Side cover-1",
+      "type": "Side cover",
+      "visible_px": 543377,
+      "big": true,
+      "structure": 10.0,
+      "status": "PRESENT",
+      "reason": "structure matches CAD"
+    },
+    {
+      "stencil": 3,
+      "name": "Large_washer-2",
+      "type": "Large_washer",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 4,
+      "name": "Large_washer-3",
+      "type": "Large_washer",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 5,
+      "name": "Large_washer-4",
+      "type": "Large_washer",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 6,
+      "name": "Large_washer-5",
+      "type": "Large_washer",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 7,
+      "name": "Large_washer-1",
+      "type": "Large_washer",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 8,
+      "name": "Small_Washer_2",
+      "type": "Small_Washer",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 9,
+      "name": "Small_Washer_1",
+      "type": "Small_Washer",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 10,
+      "name": "Nuts_M10_5",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 11,
+      "name": "Nuts_M10_4",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 12,
+      "name": "Nuts_M10_3",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 13,
+      "name": "Nuts_M10_2",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 14,
+      "name": "Nuts_M10_1",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 15,
+      "name": "Bolts_M10_5",
+      "type": "Bolts_M",
+      "visible_px": 4009,
+      "big": false,
+      "structure": 0.744,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        15
+      ],
+      "location_check": "not verifiable: part lies on the silhouette edge in this view"
+    },
+    {
+      "stencil": 16,
+      "name": "Bolts_M10_4",
+      "type": "Bolts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 17,
+      "name": "Bolts_M10_3",
+      "type": "Bolts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 18,
+      "name": "Bolts_M10_2",
+      "type": "Bolts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 19,
+      "name": "Bolts_M10_1",
+      "type": "Bolts_M",
+      "visible_px": 4753,
+      "big": false,
+      "structure": 0.807,
+      "sibling_ratio": 1.0,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        19
+      ],
+      "location_check": "not verifiable: part lies on the silhouette edge in this view"
+    },
+    {
+      "stencil": 20,
+      "name": "Nuts_M8_6",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 21,
+      "name": "Nuts_M8_5",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 22,
+      "name": "Nuts_M8_4",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 23,
+      "name": "Nuts_M8_3",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 24,
+      "name": "Nuts_M8_2",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 25,
+      "name": "Nuts_M8_1",
+      "type": "Nuts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 26,
+      "name": "Bolts_M8_6",
+      "type": "Bolts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 27,
+      "name": "Bolts_M8_5",
+      "type": "Bolts_M",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 28,
+      "name": "Bolts_M8_4",
+      "type": "Bolts_M",
+      "visible_px": 11925,
+      "big": false,
+      "structure": 0.721,
+      "sibling_ratio": 0.97,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        28
+      ],
+      "diameter_cad_px": 134.0,
+      "diameter_found_px": 147.6,
+      "shift_px": [
+        1.8,
+        -0.0
+      ],
+      "shift_rel": 0.013,
+      "scale": 1.102
+    },
+    {
+      "stencil": 29,
+      "name": "Bolts_M8_3",
+      "type": "Bolts_M",
+      "visible_px": 11592,
+      "big": false,
+      "structure": 0.744,
+      "sibling_ratio": 1.01,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        29
+      ],
+      "diameter_cad_px": 131.9,
+      "diameter_found_px": 142.5,
+      "shift_px": [
+        -1.8,
+        0.0
+      ],
+      "shift_rel": 0.014,
+      "scale": 1.081
+    },
+    {
+      "stencil": 30,
+      "name": "Bolts_M8_2",
+      "type": "Bolts_M",
+      "visible_px": 12114,
+      "big": false,
+      "structure": 0.631,
+      "sibling_ratio": 0.91,
+      "status": "ABSENT",
+      "reason": "structure score 0.63 < 0.65",
+      "cluster": [
+        30
+      ],
+      "location_check": "not verifiable: part cannot be segmented reliably even in the CAD render"
+    },
+    {
+      "stencil": 31,
+      "name": "Bolts_M8_1",
+      "type": "Bolts_M",
+      "visible_px": 12319,
+      "big": false,
+      "structure": 0.545,
+      "sibling_ratio": 1.04,
+      "status": "ABSENT",
+      "reason": "structure score 0.55 < 0.65",
+      "cluster": [
+        31
+      ],
+      "location_check": "not verifiable: part cannot be segmented reliably even in the CAD render"
+    },
+    {
+      "stencil": 32,
+      "name": "Box",
+      "type": "Box",
+      "visible_px": 1683986,
+      "big": true,
+      "structure": 4.456,
+      "status": "PRESENT",
+      "reason": "structure matches CAD"
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "image": "BG_00.png",
+  "global_offset_px": [
+    1.8,
+    1.4
+  ],
+  "global_scale": 1.0347610393433335,
+  "parts": [
+    {
+      "stencil": 1,
+      "name": "side_cover",
+      "type": "side_cover",
+      "visible_px": 366,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 2,
+      "name": "box",
+      "type": "box",
+      "visible_px": 2672499,
+      "big": true,
+      "structure": 2.084,
+      "status": "PRESENT",
+      "reason": "structure matches CAD"
+    },
+    {
+      "stencil": 3,
+      "name": "slanted_plate",
+      "type": "slanted_plate",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 4,
+      "name": "small_washer_2",
+      "type": "small_washer",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 5,
+      "name": "small_washer_1",
+      "type": "small_washer",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 6,
+      "name": "large_washer_5",
+      "type": "large_washer",
+      "visible_px": 13820,
+      "big": false,
+      "structure": 0.781,
+      "sibling_ratio": 0.96,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        6,
+        26
+      ],
+      "location_check": "not verifiable: part lies on the silhouette edge in this view"
+    },
+    {
+      "stencil": 7,
+      "name": "large_washer_4",
+      "type": "large_washer",
+      "visible_px": 25360,
+      "big": false,
+      "structure": 0.72,
+      "sibling_ratio": 1.0,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        7,
+        25
+      ],
+      "diameter_cad_px": 295.1,
+      "diameter_found_px": 293.3,
+      "shift_px": [
+        -15.3,
+        3.7
+      ],
+      "shift_rel": 0.056,
+      "scale": 0.994
+    },
+    {
+      "stencil": 8,
+      "name": "large_washer_3",
+      "type": "large_washer",
+      "visible_px": 12542,
+      "big": false,
+      "structure": 0.857,
+      "sibling_ratio": 1.39,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        8,
+        22
+      ],
+      "location_check": "not verifiable: part lies on the silhouette edge in this view"
+    },
+    {
+      "stencil": 9,
+      "name": "large_washer_2",
+      "type": "large_washer",
+      "visible_px": 16958,
+      "big": false,
+      "structure": 0.779,
+      "sibling_ratio": 1.05,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        9,
+        23
+      ],
+      "diameter_cad_px": 261.4,
+      "diameter_found_px": 253.0,
+      "shift_px": [
+        -0.2,
+        7.7
+      ],
+      "shift_rel": 0.03,
+      "scale": 0.968
+    },
+    {
+      "stencil": 10,
+      "name": "large_washer_1",
+      "type": "large_washer",
+      "visible_px": 23365,
+      "big": false,
+      "structure": 0.797,
+      "sibling_ratio": 0.92,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        10,
+        24
+      ],
+      "diameter_cad_px": 296.1,
+      "diameter_found_px": 297.9,
+      "shift_px": [
+        12.0,
+        -3.7
+      ],
+      "shift_rel": 0.045,
+      "scale": 1.006
+    },
+    {
+      "stencil": 11,
+      "name": "M10_nuts_5",
+      "type": "M10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 12,
+      "name": "M10_nuts_4",
+      "type": "M10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 13,
+      "name": "M10_nuts_3",
+      "type": "M10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 14,
+      "name": "M10_nuts_2",
+      "type": "M10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 15,
+      "name": "M10_nuts_1",
+      "type": "M10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 16,
+      "name": "M8_nuts_3",
+      "type": "M8_nuts",
+      "visible_px": 6440,
+      "big": false,
+      "structure": 0.81,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        16,
+        32
+      ],
+      "diameter_cad_px": 170.3,
+      "diameter_found_px": 172.8,
+      "shift_px": [
+        0.2,
+        -3.8
+      ],
+      "shift_rel": 0.024,
+      "scale": 1.015
+    },
+    {
+      "stencil": 17,
+      "name": "M8_nuts_6",
+      "type": "M8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 18,
+      "name": "M8_nuts_5",
+      "type": "M8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 19,
+      "name": "M8_nuts_4",
+      "type": "M8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 20,
+      "name": "M8_nuts_1",
+      "type": "M8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 21,
+      "name": "M8_nuts_2",
+      "type": "M8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 22,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 20268,
+      "big": false,
+      "structure": 0.811,
+      "sibling_ratio": 0.99,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        8,
+        22
+      ],
+      "location_check": "not verifiable: part lies on the silhouette edge in this view"
+    },
+    {
+      "stencil": 23,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 24907,
+      "big": false,
+      "structure": 0.774,
+      "sibling_ratio": 1.0,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        9,
+        23
+      ],
+      "diameter_cad_px": 261.4,
+      "diameter_found_px": 253.0,
+      "shift_px": [
+        -0.2,
+        7.7
+      ],
+      "shift_rel": 0.03,
+      "scale": 0.968
+    },
+    {
+      "stencil": 24,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 30724,
+      "big": false,
+      "structure": 0.771,
+      "sibling_ratio": 1.02,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        10,
+        24
+      ],
+      "diameter_cad_px": 296.1,
+      "diameter_found_px": 297.9,
+      "shift_px": [
+        12.0,
+        -3.7
+      ],
+      "shift_rel": 0.045,
+      "scale": 1.006
+    },
+    {
+      "stencil": 25,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 31487,
+      "big": false,
+      "structure": 0.673,
+      "sibling_ratio": 1.26,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        7,
+        25
+      ],
+      "diameter_cad_px": 295.1,
+      "diameter_found_px": 293.3,
+      "shift_px": [
+        -15.3,
+        3.7
+      ],
+      "shift_rel": 0.056,
+      "scale": 0.994
+    },
+    {
+      "stencil": 26,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 20157,
+      "big": false,
+      "structure": 0.778,
+      "sibling_ratio": 0.87,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        6,
+        26
+      ],
+      "location_check": "not verifiable: part lies on the silhouette edge in this view"
+    },
+    {
+      "stencil": 27,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 3067,
+      "big": false,
+      "structure": 0.79,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        27
+      ],
+      "location_check": "not verifiable: part lies on the silhouette edge in this view"
+    },
+    {
+      "stencil": 28,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 29,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 30,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 31,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 0,
+      "status": "NOT_VISIBLE",
+      "reason": "part is (almost) fully occluded in the CAD view - cannot be verified"
+    },
+    {
+      "stencil": 32,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "type": "hex nut style 1 gradeab_iso-7_BRep",
+      "visible_px": 5603,
+      "big": false,
+      "structure": 0.912,
+      "status": "PRESENT",
+      "reason": "structure matches CAD",
+      "cluster": [
+        16,
+        32
+      ],
+      "diameter_cad_px": 170.3,
+      "diameter_found_px": 172.8,
+      "shift_px": [
+        0.2,
+        -3.8
+      ],
+      "shift_rel": 0.024,
+      "scale": 1.015
+    }
+  ]
+}
